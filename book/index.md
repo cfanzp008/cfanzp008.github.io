@@ -6,6 +6,7 @@
 - [认知觉醒](https://book.douban.com/review/15933920/)
 - [《断舍离》（山下英子）]()
 - [《4点起床:最养生和高效的时间管理》（中岛孝志）]()
+- [《早起的奇迹》（哈尔·埃尔罗德）]()
 - [《当下的力量》（埃克哈特·托利）]()
 - [《心流》（米哈里·契克森米哈赖）]()
 - [《思考，快与慢》（丹尼尔·卡尼曼）]()
@@ -39,6 +40,14 @@
 
 ## 公开课
 - [《王阳明心学网易公开课》](https://open.163.com/newview/movie/free?pid=IHE4FMOQV&mid=RHEEG9NHI)
+
+
+## 电子书资源
+- 英文电子书github资源1：
+  - 思考致富：https://github.com/hmhard/ethiopian-books/blob/main/files/Think%20and%20Grow%20Rich%20by%20Napoleon%20Hill.pdf
+  - https://github.com/eyeke04/Books
+- 中文电子书：
+  - https://github.com/yaoxingle/bo-guan-yue-qu/tree/main
 
 
 ---
